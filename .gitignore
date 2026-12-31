@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist/public/
+verification-shots/
+.game-build-files.json
+*.log
+.DS_Store
+blender/preview_overview.png
